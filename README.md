@@ -16,3 +16,5 @@ Brute-force method is O(n)
 ## Algorithm Complexity
 
 Algorithm complexity is O(2^n)
+
+# Task 3 (asd/3): Stack abstract data type (ADT)
