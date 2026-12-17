@@ -1,4 +1,4 @@
-def знайти_НСД_методом_послдовного_перебору(m: int, n: int) -> int:
+def find_GCD_bruteforce(m: int, n: int) -> int:
   if any(not isinstance(число, int) for число in (m,n)):
     return False
   if any(not число for число in (m,n)):
@@ -25,7 +25,7 @@ def знайти_НСД_алгоритмом_Евклда(m: int, n: int) -> int
       return m
 
 
-def знайти_кльксть_терацй_НСД_методом_послдовного_перебору(m: int, n: int) -> int:
+def find_iteration_for_GCD_bruteforce(m: int, n: int) -> int:
     if any(not isinstance(число, int) for число in (m,n)):
           return False
         if any(not число for число in (m,n)):
@@ -41,18 +41,6 @@ def знайти_кльксть_терацй_НСД_методом_послдо�
                       t -= 1
 
 
-def знайти_НСД_методом_послдовного_перебору(m: int, n: int) -> int:
-    if any(not isinstance(число, int) for число in (m,n)):
-          return False
-        if any(not число for число in (m,n)):
-              return False
-            m, n = abs(m), abs(n)
-  t = min(m, n)
-  while True:
-        if m % t == 0:
-                if n % t == 0:
-                          return t
-                      t -= 1
 
 
 def main():
