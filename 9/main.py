@@ -29,6 +29,26 @@ def heap_sort(li):
   return li
 
 
+def help():
+  print('Взаємодія з масивами')
+  print('1. Задати значення (вручну) елементів масиву a')
+  print('2. Згенерувати псевдовипадково масив a з n елементів')
+  print('3. Вивести масив a')
+  print()
+  print('Конфігурація генерації')
+  print('4. Задати min_value')
+  print('5. Задати max_value')
+  print()
+  print('help')
+  print('6. Вивести це повідомлення')
+  print()
+  print('Функція')
+  print('7. heap_sort')
+  print()
+  print('Перевірка сортування')
+  print('8. is_sorted')
+
+
 def main():
   timer_enabled = False
   a = []
