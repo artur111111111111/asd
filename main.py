@@ -1,7 +1,7 @@
 def find_GCD_bruteforce(m: int, n: int) -> int:
-  if any(not isinstance(число, int) for число in (m,n)):
+  if any(not isinstance(number, int) for number in (m,n)):
     return False
-  if any(not число for число in (m,n)):
+  if any(not number for number in (m,n)):
     return False
   m, n = abs(m), abs(n)
   t = min(m, n)
@@ -13,9 +13,9 @@ def find_GCD_bruteforce(m: int, n: int) -> int:
 
 
 def find_GCD_Euclidean(m: int, n: int) -> int:
-  if any(not isinstance(число, int) for число in (m,n)):
+  if any(not isinstance(number, int) for number in (m,n)):
     return False
-  if any(not число for число in (m,n)):
+  if any(not number for number in (m,n)):
     return False
   m, n = abs(m), abs(n)
   while n != 0:
@@ -25,37 +25,19 @@ def find_GCD_Euclidean(m: int, n: int) -> int:
   return m
 
 
-def find_iteration_for_GCD_bruteforce(m: int, n: int) -> int:
-    if any(not isinstance(число, int) for число in (m,n)):
-          return False
-        if any(not число for число in (m,n)):
-              return False
-            m, n = abs(m), abs(n)
-  t = min(m, n)
-  count = 0
-  while True:
-        count += 1
-        if m % t == 0:
-                if n % t == 0:
-                          return count
-                      t -= 1
-
-
-
-
 def main():
-    print('Програма для пошуку назблбшого сплбного длбника')
-  print('Викорисьовуьбся алгориьм Евтлда ьа меьод йослдовного йошуту')
-  print('Ctrl + C для викду з йрограми')
+  print('Програма для пошуку найбільшого спільного дільника')
+  print('Використовується алгоритм Евкліда та метод послідовного пошуку')
+  print('Ctrl + C для вихіду з програми')
   while True:
-        try:
-                m = int(input('m (пле число бльше нуля) '))
-                n = int(input('n (пле число бльше нуля) '))
-                print('НСД (алгоритм Евклда)', знайти_НСД_алгоритмом_Евклда(m, n))
-                print('НСД (метод послдовного перебору)', знайти_НСД_методом_послдовного_перебору(m, n))
-except KeyboardInterrupt:
+    try:
+      m = int(input('m (ціле число більше нуля) '))
+      n = int(input('n (ціле число більше нуля) '))
+      print('НСД (алгоритм Евкліда)', знайти_НСД_алгоритмом_Евкліда(m, n))
+      print('НСД (метод послідовного перебору)', знайти_НСД_методом_послідовного_перебору(m, n))
+    except KeyboardInterrupt:
       exit()
-except Exception as e:
+    except Exception as e:
       print(e)
 
 main()
