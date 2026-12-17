@@ -1,3 +1,6 @@
+import random
+
+
 def down_heap(li, k, end):
   # a[i] <= a[2i + 1]
   # a[i] <= a[2i + 2]
@@ -24,3 +27,38 @@ def heap_sort(li):
     li[0], li[i] = li[i], li[0]
     down_heap(li, 0, i)
   return li
+
+
+def main():
+  timer_enabled = False
+  a = []
+  min_value = 1
+  max_value = 256
+  print('Лабораторна робота № 9')
+  print('Пірамідальне сортування - інтерфейс користувача')
+  print('Натисніть Ctrl + C, щоб вийти з програми')
+  print()
+  help()
+  while True:
+    try:
+      cmd = int(input('> '))
+      if cmd == 1:
+        a = [int(i) for i in input('масив a ').split()]
+      elif cmd == 2:
+        a = [random.randint(min_value, max_value) for i in range(int(input('n ')))]
+      elif cmd == 3:
+        print(a)
+      elif cmd == 4:
+        min_value = int(input('min_value '))
+      elif cmd == 5:
+        max_value = int(input('max_value '))
+      elif cmd == 6:
+        help()
+      elif cmd == 7:
+        heap_sort(a)
+      elif cmd == 8:
+        print(min([a[i - 1] <= a[i] for i in range(1, len(a))]))
+    # timer
+    except KeyboardInterrupt: exit()
+    except Exception as e: print(e)
+main()
