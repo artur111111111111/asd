@@ -46,3 +46,21 @@ def intersect_conversion_binary_search(a, b):
     if B(b, i) != -1:
       r.add(i)
   return r
+
+
+def intersect_conversion_two_pointers(a, b):
+  a = merge_sort(a)
+  b = merge_sort(b)
+  r = []
+  i, j = 0, 0
+  while i < len(a) and j < len(b):
+    if a[i] == b[j]:
+      if not r or r[-1] != a[i]:
+        r.append(a[i])
+      i += 1
+      j += 1
+    elif a[i] < b[j]:
+      i += 1
+    else:
+      j += 1
+  return r
