@@ -30,17 +30,17 @@ def main():
   a = []
   min_value = 0
   max_value = 256
-  print('Лабораторна робота No5. Бінарний пошук')
-  print('алгоритм Q - швидкий послідовний пошук')
-  print('алгоритм B - бінарний пошук')
-  print('В цій реалізації повертають індекс -1, якщо елемент не знайдено у масиві')
-  print('1. згенерувати список х елементів з псевдовипадкових значень у діапазоні min_value..max_value')
-  print('2. задати min_value')
-  print('3. задати max_value')
-  print('4. вивести список')
-  print('5. вивести елемент на позиції р')
-  print('6. пошук алгоритмом Q елементу зі значенням х')
-  print('7. пошук алгоритмом B елементу зі значенням х')
+  print("Binary search")
+  print('Algorithm Q - fast linear search')
+  print('Algorithm B - binary search')
+  print('In this implementation, both algorithms return -1 if the element is not found in the array')
+  print('1. Generate a list of x elements with pseudorandom values between min_value and max_value')
+  print('2. Set min_value')
+  print('3. Set max_value')
+  print('4. Display the list')
+  print('5. Display the element at position p')
+  print('6. Search for the value x using Algorithm Q')
+  print('7. Search for the value x using Algorithm B')
   while True:
     try:
       n = int(input('> '))
