@@ -21,6 +21,8 @@ class List:
     print(''.join(str(i) + ', ' for i in self.list).strip(', '))
   def insert(self, p, x):
     self.list.insert(p, x)
+  def generate_random(self, x, min_random_range = 0, max_random_range = 100):
+    self.list = [random.randint(min_random_range, max_random_range) for i in range(x)]
 
 
 class Stack:
