@@ -55,7 +55,7 @@ def main():
       x.generate_random(n)
       x.printlist()
     except: pass
-  y = stack()
+  y = Stack()
   print('Working with the list')
   print('1. add - add element х')
   print('2. insert - insert element х at position р') # insert2
