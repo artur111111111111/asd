@@ -4,7 +4,7 @@
 
 Euclidean algorithm is O(log n)
 
-Brute-force method is | O(n)
+Brute-force method is O(n)
 
 ![euclidean_iterations](1/iterations_euclidean.png)
 
