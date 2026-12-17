@@ -9,3 +9,10 @@ Brute-force method is O(n)
 ![euclidean_iterations](1/iterations_euclidean.png)
 
 ![bruteforce_iterations](1/iterations_bruteforce.png)
+
+
+# Task 2 (asd/2): Towers of Hanoi
+
+## Algorithm Complexity
+
+Algorithm complexity is O(2^n)
