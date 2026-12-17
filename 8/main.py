@@ -37,3 +37,12 @@ def merge_sort(a):
   left = merge_sort(a[:middle])
   right = merge_sort(a[middle:])
   return merge(left, right)
+
+
+def intersect_conversion_binary_search(a, b):
+  b = merge_sort(b)
+  r = set()
+  for i in a:
+    if B(b, i) != -1:
+      r.add(i)
+  return r
