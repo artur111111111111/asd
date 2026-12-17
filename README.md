@@ -26,3 +26,5 @@ Algorithm complexity is O(2^n)
 # Task 6 (asd/6): Merge Sort
 
 # Task 7 (asd/7): Insertion Sort
+
+# Task 8 (asd/8): Intersection
