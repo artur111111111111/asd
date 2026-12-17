@@ -26,15 +26,15 @@ def find_GCD_Euclidean(m: int, n: int) -> int:
 
 
 def main():
-  print('Програма для пошуку найбільшого спільного дільника')
-  print('Використовується алгоритм Евкліда та метод послідовного пошуку')
-  print('Ctrl + C для вихіду з програми')
+  print('Search GCD')
+  print('Using Euclidean and bruteforce')
+  print('Ctrl + C for exit')
   while True:
     try:
-      m = int(input('m (ціле число більше нуля) '))
-      n = int(input('n (ціле число більше нуля) '))
-      print('НСД (алгоритм Евкліда)', знайти_НСД_алгоритмом_Евкліда(m, n))
-      print('НСД (метод послідовного перебору)', знайти_НСД_методом_послідовного_перебору(m, n))
+      m = int(input('m (integer > 0) '))
+      n = int(input('n (integer > 0) '))
+      print('GCD (Euclidean)', find_GCD_Euclidean(m, n))
+      print('GCD (Bruteforce)', find_GCD_bruteforce(m, n))
     except KeyboardInterrupt:
       exit()
     except Exception as e:
