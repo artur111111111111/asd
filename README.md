@@ -35,6 +35,7 @@ Algorithm complexity is O(log n)
 Algorithm complexity is O(n log n)
 
 # Task 7 (asd/7): Insertion Sort
+Algorithm complexity is O(n) in the best case and O(n^2) in the worst case
 
 # Task 8 (asd/8): Intersection
 
