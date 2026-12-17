@@ -21,4 +21,4 @@ Algorithm complexity is O(2^n)
 
 # Task 4 (asd/4): Linear Search and Optimized Linear Search
 
-# Task 5 (asd/5): Binary Search
+# Task 5 (asd/5): Binary Search (first occurrence of a value)
