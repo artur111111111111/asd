@@ -1,3 +1,6 @@
+import random
+
+
 def Q(a, x):
   a += [x]
   i = 0
@@ -60,4 +63,7 @@ def main():
       exit()
     except Exception as e:
       print()
-main()
+
+
+if __name__ == '__main__':
+  main()
