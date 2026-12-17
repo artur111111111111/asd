@@ -24,3 +24,5 @@ Algorithm complexity is O(2^n)
 # Task 5 (asd/5): Binary Search (first occurrence of a value)
 
 # Task 6 (asd/6): Merge Sort
+
+# Task 7 (asd/7): Insertion Sort
