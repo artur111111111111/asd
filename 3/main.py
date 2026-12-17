@@ -25,25 +25,25 @@ class List:
     self.list.insert(p, x)
 
 
-class стек:
+class Stack:
   def __init__(self):
-    self.стек = []
+    self.stack = []
   def makenull(self):
-    self.стек = []
+    self.stack = []
   def top(self):
-    return self.стек[0]
+    return self.stack[0]
   def pop(self):
-    self.стек = self.стек[1:]
+    self.stack = self.stack[1:]
   def push(self, x):
-    self.стек = [x] + self.стек
+    self.stack = [x] + self.stack
   def empty(self):
-    return not len(self.стек)
-  def generate_random(self, x, мінімум = 0, максимум = 100):
-    self.стек = [random.randint(мінімум, максимум) for i in range(x)]
+    return not len(self.stack)
+  def generate_random(self, x, min_random_range = 0, max_random_range = 100):
+    self.stack = [random.randint(min_random_range, max_random_range) for i in range(x)]
   def print(self):
-    print(''.join(str(i) + ', ' for i in self.стек).strip(', '))
+    print(''.join(str(i) + ', ' for i in self.stack).strip(', '))
   def це_паліндром(self):
-    return self.стек == self.стек[::-1]
+    return self.stack == self.stack[::-1]
 
 
 def main():
@@ -57,7 +57,7 @@ def main():
       x.generate_random(n)
       x.printlist()
     except: pass
-  y = стек()
+  y = stack()
   print('Взаємодія зі списком')
   print('1. add - додати елемент х')
   print('2. insert - вставити елемент х у позицію р') # insert2
