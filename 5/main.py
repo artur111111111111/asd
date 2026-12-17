@@ -62,7 +62,7 @@ def main():
     except KeyboardInterrupt:
       exit()
     except Exception as e:
-      print()
+      print(e)
 
 
 if __name__ == '__main__':
