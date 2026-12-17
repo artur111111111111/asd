@@ -30,23 +30,24 @@ def heap_sort(li):
 
 
 def help():
-  print('Взаємодія з масивами')
-  print('1. Задати значення (вручну) елементів масиву a')
-  print('2. Згенерувати псевдовипадково масив a з n елементів')
-  print('3. Вивести масив a')
+  print('Working with arrays')
+  print('1. Manually set the values of the elements in array a')
+  print('2. Randomly generate array a with n elements')
+  print('3. Print array a')
   print()
-  print('Конфігурація генерації')
-  print('4. Задати min_value')
-  print('5. Задати max_value')
+  print('Generation configuration')
+  print('4. Set min_value')
+  print('5. Set max_value')
   print()
-  print('help')
-  print('6. Вивести це повідомлення')
+  print('Help')
+  print('6. Print this help message')
   print()
-  print('Функція')
+  print('Function')
   print('7. heap_sort')
   print()
-  print('Перевірка сортування')
+  print('Sorting verification')
   print('8. is_sorted')
+
 
 
 def main():
@@ -54,16 +55,15 @@ def main():
   a = []
   min_value = 1
   max_value = 256
-  print('Лабораторна робота № 9')
-  print('Пірамідальне сортування - інтерфейс користувача')
-  print('Натисніть Ctrl + C, щоб вийти з програми')
+  print('Heap Sort')
+  print('Press Ctrl+C to exit')
   print()
   help()
   while True:
     try:
       cmd = int(input('> '))
       if cmd == 1:
-        a = [int(i) for i in input('масив a ').split()]
+        a = [int(i) for i in input('array a ').split()]
       elif cmd == 2:
         a = [random.randint(min_value, max_value) for i in range(int(input('n ')))]
       elif cmd == 3:
