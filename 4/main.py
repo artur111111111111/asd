@@ -2,10 +2,12 @@ import random
 
 
 def S(a, x):
-  for i in range(len(a)):
-    if a[i] == x:
-      return i
-  return -1
+  i = 0
+  while a[i] != x:
+    i += 1
+    if i > len(a):
+      break
+  return -1 if i == len(a) else i
 
 
 def Q(a, x):
@@ -21,17 +23,16 @@ def main():
   a = []
   min_value = 0
   max_value = 256
-  print('Лабораторна робота No4. Послідовний пошук')
-  print('алгоритм Q - швидкий послідовний пошук')
-  print('алгоритм S - послідовний пошук')
-  print('В цій реалізації повертають індекс -1, якщо елемент не знайдено у масиві')
-  print('1. згенерувати список х елементів з псевдовипадкових значень у діапазоні min_value..max_value')
-  print('2. задати min_value')
-  print('3. задати max_value')
-  print('4. вивести список')
-  print('5. вивести елемент на позиції р')
-  print('6. пошук алгоритмом Q елементу зі значенням х')
-  print('7. пошук алгоритмом S елементу зі значенням х')
+  print('Algorithm Q - fast linear search')
+  print('Algorithm S - linear search')
+  print('In this implementation both algorithms return -1 if the element is not found in the array')
+  print('1. Generate a list of x elements with pseudorandom values in the range min_value..max_value')
+  print('2. Set min_value')
+  print('3. Set max_value')
+  print('4. Display the list')
+  print('5. Display the element at position p')
+  print('6. Search for the value x using Algorithm Q')
+  print('7. Search for the value x using Algorithm S')
   while True:
     try:
       n = int(input('> '))
@@ -53,4 +54,7 @@ def main():
       exit()
     except Exception as e:
       print()
-main()
+
+
+if __name__ == '__main__':
+  main()
