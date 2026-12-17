@@ -83,3 +83,30 @@ def intersect_bruteforce(a, b):
         r.add(i)
         break
   return r
+
+
+def intersect_conversion_binary_search_with_sorted(a, b):
+  b = sorted(b)
+  r = set()
+  for i in a:
+    if B(b, i) != -1:
+      r.add(i)
+  return r
+
+
+def intersect_conversion_two_pointers_with_sorted(a, b):
+  a = sorted(a)
+  b = sorted(b)
+  r = []
+  i, j = 0, 0
+  while i < len(a) and j < len(b):
+    if a[i] == b[j]:
+      if not r or r[-1] != a[i]:
+        r.append(a[i])
+      i += 1
+      j += 1
+    elif a[i] < b[j]:
+      i += 1
+    else:
+      j += 1
+  return r
