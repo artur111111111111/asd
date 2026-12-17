@@ -120,3 +120,62 @@ def count_intersect_bruteforce(a, b):
       if i == j:
         break
   return k
+
+
+def count_intersect_conversion_hash_table(a, b):
+  b = set(b)
+  k = 0
+  for i in a:
+    if i in b:
+      k += 1
+  return k
+
+
+def count_intersect_conversion_two_pointers(a, b):
+  a = merge_sort(a)
+  b = merge_sort(b)
+  r = []
+  k = 0
+  i, j = 0, 0
+  while i < len(a) and j < len(b):
+    k += 1
+    if a[i] == b[j]:
+      if not r or r[-1] != a[i]:
+        r.append(a[i])
+      i += 1
+      j += 1
+    elif a[i] < b[j]:
+      i += 1
+    else:
+      j += 1
+  return k
+
+
+def count_B(a, x):
+  left = 0
+  right = len(a) - 1
+  k = 0
+  while left <= right:
+    k += 1
+    middle = (left + right) // 2
+    if a[middle] == x:
+      return [middle, k]
+    elif a[middle] < x:
+      left = middle + 1
+    else:
+      right = middle - 1
+  return [-1, k]
+
+
+def count_intersect_conversion_binary_search(a, b):
+  b = merge_sort(b)
+  r = set()
+  k = 0
+  k_binary = 0
+  for i in a:
+    k += 1
+    res = count_B(b, i)
+    k_binary += res[1]
+    if res[0] != -1:
+      r.add(i)
+  return [k, k_binary]
