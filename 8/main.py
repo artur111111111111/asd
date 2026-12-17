@@ -64,3 +64,12 @@ def intersect_conversion_two_pointers(a, b):
     else:
       j += 1
   return r
+
+
+def intersect_conversion_hash_table(a, b):
+  b = set(b)
+  r = set()
+  for i in a:
+    if i in b:
+      r.add(i)
+  return r
