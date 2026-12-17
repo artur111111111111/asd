@@ -18,3 +18,5 @@ Brute-force method is O(n)
 Algorithm complexity is O(2^n)
 
 # Task 3 (asd/3): Linear list and Stack Abstract Data Types (ADT) with Palindrome Checking
+
+# Task 4 (asd/4): Linear Search and Optimized Linear Search
