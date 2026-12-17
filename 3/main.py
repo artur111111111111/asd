@@ -1,28 +1,28 @@
-class список:
+class List:
   def __init__(self):
-    self.список = []
+    self.list = []
   def add(self, x):
-    self.список += [x]
+    self.list += [x]
   def insert(self, x, p):
-    self.список[p] = x
+    self.list[p] = x
   def locate(self, x):
-    return self.список.index(x)
+    return self.list.index(x)
   def retrieve(self, p):
-    return self.список[p]
+    return self.list[p]
   def delete(self, p):
-    self.список = [self.список[i] for i in range(len(self.список)) if i != p]
+    self.list = [self.list[i] for i in range(len(self.list)) if i != p]
   def next(self, p):
-    return self.список[p + 1]
+    return self.list[p + 1]
   def previous(self, p):
-    return self.список[p - 1]
+    return self.list[p - 1]
   def makenull(self):
-    self.список = []
+    self.list = []
   def first(self):
-    return self.список[0]
+    return self.list[0]
   def printlist(self):
-    print(''.join(str(i) + ', ' for i in self.список).strip(', '))
+    print(''.join(str(i) + ', ' for i in self.list).strip(', '))
   def insert2(self, p, x):
-    self.список.insert(p, x)
+    self.list.insert(p, x)
 
 
 class стек:
@@ -47,8 +47,8 @@ class стек:
 
 
 def main():
-  print('АТД лінійний список та АТД стек')
-  x = список()
+  print('ADT linear list and ADT stack')
+  x = List()
   n = 0
   while n < 1:
     try:
