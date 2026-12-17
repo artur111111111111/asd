@@ -21,10 +21,21 @@ Algorithm complexity is O(2^n)
 
 # Task 4 (asd/4): Linear Search and Optimized Linear Search
 
+## Algorithm Complexity
+Algorithm complexity is O(n)
+
 # Task 5 (asd/5): Binary Search (first occurrence of a value)
 
+## Algorithm Complexity
+Algorithm complexity is O(log n)
+
 # Task 6 (asd/6): Merge Sort
+
+## Algorithm Complexity
+Algorithm complexity is O(n log n)
 
 # Task 7 (asd/7): Insertion Sort
 
 # Task 8 (asd/8): Intersection
+
+# Task 9 (asd/9): Heap Sort
