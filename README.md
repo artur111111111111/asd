@@ -39,3 +39,5 @@ Algorithm complexity is O(n log n)
 # Task 8 (asd/8): Intersection
 
 # Task 9 (asd/9): Heap Sort
+
+# Task 10 (asd/10): Quick Sort
