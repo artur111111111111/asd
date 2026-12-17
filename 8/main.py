@@ -270,9 +270,9 @@ def main():
   min_value = 1
   max_value = 256
   fname = 'test.txt'
-  print('Лабораторна робота № 8')
-  print('Попереднє сортування - інтерфейс користувача')
-  print('Натисніть Ctrl + C, щоб вийти з програми')
+  print('Intersection')
+  print('User interface')
+  print('Press Ctrl+C to exit')
   print()
   help()
   while True:
@@ -283,13 +283,13 @@ def main():
         timer_enabled = not timer_enabled
       if timer_enabled:
         begin = perf_counter()
-      # Взаємодія з масивами
+      # Working with arrays
       if cmd == 1:
-        a = [int(i) for i in input('елементи a ').split()]
+        a = [int(i) for i in input('elements a ').split()]
       elif cmd == 2:
-        b = [int(i) for i in input('елементи b ').split()]
+        b = [int(i) for i in input('elements b ').split()]
       elif cmd == 3:
-        a, b = [[random.randint(min_value, max_value) for i in range(int(input(f"розмір {['a', 'b'][j]} ")))] for j in range(2)]
+        a, b = [[random.randint(min_value, max_value) for i in range(int(input(f"size {['a', 'b'][j]} ")))] for j in range(2)]
       elif cmd == 4:
         a = [random.randint(min_value, max_value) for i in range(int(input('n ')))]
       elif cmd == 5:
@@ -309,14 +309,14 @@ def main():
       elif cmd == 10:
         print('a', a)
         print('b', b)
-      # Конфігурація генерації та збереження файлів
+      # File generation and saving configuration
       elif cmd == 11:
         min_value = int(input('min_value '))
       elif cmd == 12:
         max_value = int(input('max_value '))
       elif cmd == 13:
         fname = input('fname ')
-      # Функції
+      # Functions
       elif cmd == 15:
         print(intersect_bruteforce(a, b))
       elif cmd == 16:
@@ -329,7 +329,7 @@ def main():
         print(intersect_conversion_binary_search_with_sorted(a, b))
       elif cmd == 20:
         print(intersect_conversion_two_pointers_with_sorted(a, b))
-      # Функції з лічильником
+      # Functions with a counter
       elif cmd == 21:
         print(count_intersect_bruteforce(a, b))
       elif cmd == 22:
@@ -342,15 +342,20 @@ def main():
         print(count_intersect_conversion_binary_search_with_sorted(a, b))
       elif cmd == 26:
         print(count_intersect_conversion_two_pointers_with_sorted(a, b))
-      # Конфігурація псевдовипадкового генератору
+      # Pseudorandom number generator configuration
       elif cmd == 27:
         random.seed(input('seed '))
-      # help
+      # Help
       elif cmd == 28:
         help()
-      # timer
+      # Timer
       if timer_enabled:
         print(perf_counter() - begin)
-    except KeyboardInterrupt: exit()
-    except Exception as e: print(e)
-main()
+    except KeyboardInterrupt:
+      exit()
+    except Exception as e:
+      print(e)
+
+
+if __name__ == '__main__':
+  main()
