@@ -1,14 +1,16 @@
 def find_GCD_bruteforce(m: int, n: int) -> int:
-  if any(not isinstance(number, int) for number in (m,n)):
+  if any(not isinstance(число, int) for число in (m,n)):
     return False
-  if any(not number for number in (m,n)):
+  if any(not число for число in (m,n)):
     return False
   m, n = abs(m), abs(n)
   t = min(m, n)
+  count = 0
   while True:
+    count += 1
     if m % t == 0:
       if n % t == 0:
-        return t
+        return count
     t -= 1
 
 
