@@ -110,3 +110,13 @@ def intersect_conversion_two_pointers_with_sorted(a, b):
     else:
       j += 1
   return r
+
+
+def count_intersect_bruteforce(a, b):
+  k = 0
+  for i in a:
+    for j in b:
+      k += 1
+      if i == j:
+        break
+  return k
