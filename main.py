@@ -12,17 +12,17 @@ def find_GCD_bruteforce(m: int, n: int) -> int:
     t -= 1
 
 
-def знайти_НСД_алгоритмом_Евклда(m: int, n: int) -> int:
-    if any(not isinstance(число, int) for число in (m,n)):
-          return False
-        if any(not число for число in (m,n)):
-              return False
-            m, n = abs(m), abs(n)
+def find_GCD_Euclidean(m: int, n: int) -> int:
+  if any(not isinstance(число, int) for число in (m,n)):
+    return False
+  if any(not число for число in (m,n)):
+    return False
+  m, n = abs(m), abs(n)
   while n != 0:
-        r = m % n
-        m = n
-        n = r
-      return m
+    r = m % n
+    m = n
+    n = r
+  return m
 
 
 def find_iteration_for_GCD_bruteforce(m: int, n: int) -> int:
