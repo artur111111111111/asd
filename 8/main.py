@@ -179,3 +179,37 @@ def count_intersect_conversion_binary_search(a, b):
     if res[0] != -1:
       r.add(i)
   return [k, k_binary]
+
+
+def count_intersect_conversion_binary_search_with_sorted(a, b):
+  b = sorted(b)
+  r = set()
+  k = 0
+  k_binary = 0
+  for i in a:
+    k += 1
+    res = count_B(b, i)
+    k_binary += res[1]
+    if res[0] != -1:
+      r.add(i)
+  return [k, k_binary]
+
+
+def count_intersect_conversion_two_pointers_with_sorted(a, b):
+  a = sorted(a)
+  b = sorted(b)
+  r = []
+  k = 0
+  i, j = 0, 0
+  while i < len(a) and j < len(b):
+    k += 1
+    if a[i] == b[j]:
+      if not r or r[-1] != a[i]:
+        r.append(a[i])
+      i += 1
+      j += 1
+    elif a[i] < b[j]:
+      i += 1
+    else:
+      j += 1
+  return k
