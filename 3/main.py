@@ -42,7 +42,7 @@ class Stack:
     self.stack = [random.randint(min_random_range, max_random_range) for i in range(x)]
   def print(self):
     print(''.join(str(i) + ', ' for i in self.stack).strip(', '))
-  def це_паліндром(self):
+  def is_palindrome(self):
     return self.stack == self.stack[::-1]
 
 
@@ -52,34 +52,34 @@ def main():
   n = 0
   while n < 1:
     try:
-      print('Кількість елементів n у списку')
+      print('Enter the number of elements in the list (n)')
       n = int(input('n '))
       x.generate_random(n)
       x.printlist()
     except: pass
   y = stack()
-  print('Взаємодія зі списком')
-  print('1. add - додати елемент х')
-  print('2. insert - вставити елемент х у позицію р') # insert2
-  print('3. locate - індекс елемента х')
-  print('4. retrieve - значення елементу за індексом р')
-  print('5. delete - видалити елемент за індексом р')
-  print('6. next - значення елементу з індексом р + 1')
-  print('7. previous - значення елементу з індексом р - 1')
-  print('8. makenull - зробити список порожнім')
-  print('9. first - повернути перший елемент списку')
-  print('10. printlist - вивести список')
-  print('11. generate_random - згенерувати список з х елементів')
+  print('Working with the list')
+  print('1. add - add element х')
+  print('2. insert - insert element х at position р') # insert2
+  print('3. locate - find the index of element х')
+  print('4. retrieve - get the value of the element at index р')
+  print('5. delete - delete the element at index р')
+  print('6. next - get the value of the element at index р + 1')
+  print('7. previous - get the value of the element at index р - 1')
+  print('8. makenull - make the list empty')
+  print('9. first - return the first element of the list')
+  print('10. printlist - display the list')
+  print('11. generate_random - generate a list with x elements')
   print()
-  print('Взаємодія зі стеком')
-  print('12. makenull - робить стек пустим')
-  print('13. top - повертає останній доданий у стек елемент')
-  print('14. pop - видаляє останній доданий у стек елемент')
-  print('15. push - додає елемент х у стек')
-  print('16. empty - повертає True, якщо стек пустий та False в іншому випадку')
-  print('17. generate_random - згенерувати список з х елементів')
-  print('18. print - вивести стек')
-  print('19. це_палiндром - перевірка, чи є значення у стеку паліндромом')
+  print('Working with the stack')
+  print('12. makenull - make the stack empty')
+  print('13. top - return the most recently added element')
+  print('14. pop - remove the most recently added element')
+  print('15. push - add element x to the stack')
+  print('16. empty - return True if the stack is empty, and False otherwise')
+  print('17. generate_random - generate a stack with x elements')
+  print('18. print - display the stack')
+  print('19. is_palindrome - check whether the stack contents form a palindrome')
   while True:
     try:
       cmd = int(input('> '))
@@ -120,7 +120,7 @@ def main():
       elif cmd == 18:
         y.print()
       elif cmd == 19:
-        print(y.це_паліндром())
+        print(y.is_palindrome())
     except KeyboardInterrupt:
       exit()
     except Exception as e:
