@@ -1,3 +1,3 @@
-!(test1.png)
+![test](test1.png)
 
-!(test2.png)
+![test](test2.png)
