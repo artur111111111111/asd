@@ -3,8 +3,6 @@ class List:
     self.list = []
   def add(self, x):
     self.list += [x]
-  def insert(self, x, p):
-    self.list[p] = x
   def locate(self, x):
     return self.list.index(x)
   def retrieve(self, p):
@@ -21,7 +19,7 @@ class List:
     return self.list[0]
   def printlist(self):
     print(''.join(str(i) + ', ' for i in self.list).strip(', '))
-  def insert2(self, p, x):
+  def insert(self, p, x):
     self.list.insert(p, x)
 
 
@@ -86,7 +84,7 @@ def main():
       if cmd == 1:
         x.add(int(input('x ')))
       elif cmd == 2:
-        x.insert2(int(input('x ')), int(input('p ')))
+        x.insert(int(input('x ')), int(input('p ')))
       elif cmd == 3:
         print(x.locate(int(input('x '))))
       elif cmd == 4:
