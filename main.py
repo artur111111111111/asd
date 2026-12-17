@@ -5,12 +5,10 @@ def find_GCD_bruteforce(m: int, n: int) -> int:
     return False
   m, n = abs(m), abs(n)
   t = min(m, n)
-  count = 0
   while True:
-    count += 1
     if m % t == 0:
       if n % t == 0:
-        return count
+        return t
     t -= 1
 
 
