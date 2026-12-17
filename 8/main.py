@@ -73,3 +73,13 @@ def intersect_conversion_hash_table(a, b):
     if i in b:
       r.add(i)
   return r
+
+
+def intersect_bruteforce(a, b):
+  r = set()
+  for i in a:
+    for j in b:
+      if i == j:
+        r.add(i)
+        break
+  return r
