@@ -81,4 +81,7 @@ def main():
     # timer
     except KeyboardInterrupt: exit()
     except Exception as e: print(e)
-main()
+
+
+if __name__ == '__main__':
+  main()
