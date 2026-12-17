@@ -33,16 +33,15 @@ def main():
   min_value = 0
   max_value = 256
   fname = 'result'
-  print('Лабораторна робота No6. Сортування злиттям')
-  print('iм\'я файлу за замовченням: result')
-  print('алгоритм Mergesort - Сортування злиттям')
-  print('1. згенерувати список х елементів з псевдовипадкових значень у діапазоні min_value..max_value')
-  print('2. задати min_value')
-  print('3. задати max_value')
-  print('4. вивести список')
-  print('5. вивести елемент на позиції р')
-  print('6. сортування алгоритмом злиття')
-  print('7. змінити назву файла (fname) для збереження даних')
+  print(f'Default filename: {fname}')
+  print('Algorithm Merge Sort')
+  print('1. Generate a list of x elements with pseudorandom values in range min_value..max_value')
+  print('2. Set min_value')
+  print('3. Set max_value')
+  print('4. Print list')
+  print('5. Print the element at position p')
+  print('6. Sort using the merge sort algorithm')
+  print('7. Change the filename (fname) used to save the data')
   while True:
     try:
       n = int(input('> '))
