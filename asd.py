@@ -147,3 +147,72 @@ class asd:
         j -= 1
       a[j + 1] = v
     return a
+
+  def intersect_conversion_binary_search(a, b):
+    b = merge_sort(b)
+    r = set()
+    for i in a:
+      if B(b, i) != -1:
+        r.add(i)
+    return r
+
+
+  def intersect_conversion_two_pointers(a, b):
+    a = merge_sort(a)
+    b = merge_sort(b)
+    r = []
+    i, j = 0, 0
+    while i < len(a) and j < len(b):
+      if a[i] == b[j]:
+        if not r or r[-1] != a[i]:
+          r.append(a[i])
+        i += 1
+        j += 1
+      elif a[i] < b[j]:
+        i += 1
+      else:
+        j += 1
+    return r
+
+  def intersect_conversion_hash_table(a, b):
+    b = set(b)
+    r = set()
+    for i in a:
+      if i in b:
+        r.add(i)
+    return r
+
+
+  def intersect_bruteforce(a, b):
+    r = set()
+    for i in a:
+      for j in b:
+        if i == j:
+          r.add(i)
+          break
+    return r
+
+  def intersect_conversion_binary_search_with_sorted(a, b):
+    b = sorted(b)
+    r = set()
+    for i in a:
+      if B(b, i) != -1:
+        r.add(i)
+    return r
+
+  def intersect_conversion_two_pointers_with_sorted(a, b):
+    a = sorted(a)
+    b = sorted(b)
+    r = []
+    i, j = 0, 0
+    while i < len(a) and j < len(b):
+      if a[i] == b[j]:
+        if not r or r[-1] != a[i]:
+          r.append(a[i])
+        i += 1
+        j += 1
+      elif a[i] < b[j]:
+        i += 1
+      else:
+        j += 1
+    return r
