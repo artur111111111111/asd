@@ -34,3 +34,50 @@ class asd:
       print(f"Move disk {disk} from peg {source_tower} to peg {target_tower}")
       # move n - 1 disks from the auxiliary peg to the target peg
       solve_towers_of_hanoi(number_of_disks - 1, hanoi_towers, auxiliary_tower, target_tower, source_tower)
+
+  class List:
+    def __init__(self):
+      self.list = []
+    def add(self, x):
+      self.list += [x]
+    def locate(self, x):
+      return self.list.index(x)
+    def retrieve(self, p):
+      return self.list[p]
+    def delete(self, p):
+      self.list = [self.list[i] for i in range(len(self.list)) if i != p]
+    def next(self, p):
+      return self.list[p + 1]
+    def previous(self, p):
+      return self.list[p - 1]
+    def makenull(self):
+      self.list = []
+    def first(self):
+      return self.list[0]
+    def printlist(self):
+      print(''.join(str(i) + ', ' for i in self.list).strip(', '))
+    def insert(self, p, x):
+      self.list.insert(p, x)
+    def generate_random(self, x, min_random_range = 0, max_random_range = 100):
+      self.list = [random.randint(min_random_range, max_random_range) for i in range(x)]
+
+  class Stack:
+    def __init__(self):
+      self.stack = []
+    def makenull(self):
+      self.stack = []
+    def top(self):
+      return self.stack[0]
+    def pop(self):
+      self.stack = self.stack[1:]
+    def push(self, x):
+      self.stack = [x] + self.stack
+    def empty(self):
+      return not len(self.stack)
+    def generate_random(self, x, min_random_range = 0, max_random_range = 100):
+      self.stack = [random.randint(min_random_range, max_random_range) for i in range(x)]
+    def print(self):
+      print(''.join(str(i) + ', ' for i in self.stack).strip(', '))
+    def is_palindrome(self):
+      return self.stack == self.stack[::-1]
+
