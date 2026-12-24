@@ -158,8 +158,8 @@ class asd:
 
 
   def intersect_conversion_two_pointers(a, b):
-    a = merge_sort(a)
-    b = merge_sort(b)
+    a = asd.merge_sort(a)
+    b = asd.merge_sort(b)
     r = []
     i, j = 0, 0
     while i < len(a) and j < len(b):
