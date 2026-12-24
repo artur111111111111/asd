@@ -134,8 +134,8 @@ class asd:
     if len(a) <= 1:
       return a
     middle = len(a) // 2
-    left = merge_sort(a[:middle])
-    right = merge_sort(a[middle:])
+    left = asd.merge_sort(a[:middle])
+    right = asd.merge_sort(a[middle:])
     return merge(left, right)
 
   def insertion_sort(a):
