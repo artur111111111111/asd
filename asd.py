@@ -196,7 +196,7 @@ class asd:
     b = sorted(b)
     r = set()
     for i in a:
-      if B(b, i) != -1:
+      if asd.B(b, i) != -1:
         r.add(i)
     return r
 
