@@ -240,7 +240,7 @@ class asd:
     # max -> end
     for i in range(size - 1, 0, -1):
       li[0], li[i] = li[i], li[0]
-      down_heap(li, 0, i)
+      asd.down_heap(li, 0, i)
     return li
 
   def Q(a):
