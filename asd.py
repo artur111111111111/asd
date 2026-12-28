@@ -236,7 +236,7 @@ class asd:
     size = len(li)
     # max-heap
     for i in range(size // 2 - 1, -1, -1):
-      down_heap(li, i, size)
+      asd.down_heap(li, i, size)
     # max -> end
     for i in range(size - 1, 0, -1):
       li[0], li[i] = li[i], li[0]
