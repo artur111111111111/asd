@@ -246,4 +246,4 @@ class asd:
   def Q(a):
     if len(a) <= 1:
       return a
-    return Q([n for n in a if n < a[0]]) + [n for n in a if n == a[0]] + Q([n for n in a if n > a[0]])
+    return asd.Q([n for n in a if n < a[0]]) + [n for n in a if n == a[0]] + Q([n for n in a if n > a[0]])
